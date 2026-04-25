@@ -1,0 +1,6 @@
+scikit-learn
+sentence-transformers
+streamlit
+groq
+pdfplumber
+reportlab

@@ -1,0 +1,6 @@
+Poste : Data Scientist
+Expérience requise : 2 à 4 ans minimum
+Formation : Bac+5 en Data Science, Informatique, Statistiques ou équivalent
+Compétences : Python (Pandas, NumPy, Scikit-learn), Machine Learning, SQL, Data Visualization (Power BI / Tableau), notions en Deep Learning, manipulation de données (ETL)
+Langues : Français courant, Anglais technique
+Missions : Analyse et exploitation des données, conception de modèles prédictifs, data cleaning et préparation des données, visualisation des résultats, collaboration avec les équipes métiers, participation aux projets Big Data et IA

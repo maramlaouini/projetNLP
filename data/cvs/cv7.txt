@@ -1,0 +1,6 @@
+Nom : chayma
+Formation : Licence / Master en Data Science ou Informatique, 2023
+Expérience : 6 mois stage
+Compétences : Python (Pandas, NumPy), bases en Machine Learning, SQL, Excel, Data Visualization (Matplotlib / Power BI)
+Langues : Français
+Projets : Analyse de données et création d’un modèle simple de prédiction (ex : classification ou régression) sur un dataset réel

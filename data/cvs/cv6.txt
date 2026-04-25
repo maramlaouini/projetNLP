@@ -1,0 +1,6 @@
+Nom : mariem
+Formation : Master Génie Logiciel
+Expérience : 4 ans React et TypeScript
+Compétences : React, TypeScript, SQL, REST APIs, Node.js
+Langues : Français
+Projets :  portfolio GitHub actif.
